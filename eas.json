@@ -1,37 +1,17 @@
 {
   "cli": {
-    "version": ">= 13.0.0",
-    "appVersionSource": "local"
+    "version": ">= 10.0.0"
   },
   "build": {
-    "standalone": {
-      "distribution": "internal",
-      "android": {
-        "buildType": "apk",
-        "gradleCommand": ":app:assembleRelease",
-        "image": "latest",
-        "env": {
-          "EXPO_PUBLIC_APP_MODE": "standalone"
-        }
-      },
-      "env": {
-        "EXPO_PUBLIC_APP_MODE": "standalone"
-      }
-    },
     "preview": {
-      "distribution": "internal",
       "android": {
         "buildType": "apk"
       }
     },
     "production": {
       "android": {
-        "buildType": "app-bundle",
-        "gradleCommand": ":app:bundleRelease"
+        "buildType": "apk"
       }
     }
-  },
-  "submit": {
-    "production": {}
   }
 }
